@@ -8,7 +8,9 @@
 My name is Hazy or Maly but i'd prefer you to call me Maly!!
 --> Or!!! You can call me wtv u like!!!!!
 
-[ Pronouns!! : They/them!!! ]
+[ Pronouns!! : They/them/she/her/any!!! ]
+
+*I prefer they/them!!! 
 
 don't ask about my age please, i'll tell you if i feel comfortable enough!!
 
