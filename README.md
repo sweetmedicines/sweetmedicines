@@ -33,7 +33,7 @@ Object Shows : Animatic Battles, Battle For Dream Island, The Nightly Manor, hfj
 
 Minecraft Series: Searching for a world that doesnt exist, Unstable smp,...
 
--> These are the fandoms i active the most!! ( still have lots of fandom but i cant remember all of it lol )
+-> These are fandoms i active the most!! ( still have lots of fandom but i cant remember all of it lol )
 
 <img width="735" height="439" alt="image" src="https://github.com/user-attachments/assets/16a1579d-7498-491a-a74d-96624f7e1f57" />
 
